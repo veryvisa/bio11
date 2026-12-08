@@ -1,0 +1,16 @@
+/* Study-site family bar (kit/family.py; copied verbatim into every course site, sha1-checked by kit/family_check.py).
+   Uses each site's own --line / --panel / --ink / --muted, with fallbacks. Wraps on a phone, never scrolls sideways. */
+.famtop{max-width:900px;margin:0 auto;padding:6px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:.86rem;line-height:1.3;color:var(--muted,#666)}
+.famtop .crumbs,.famtop .famsw{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;min-width:0}
+.famtop a,.famtop b{display:inline-flex;align-items:center;gap:.3em;min-height:36px;padding:0 4px;color:var(--ink,#222);text-decoration:none;font-weight:600}
+.famtop a{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 30%,transparent);text-underline-offset:3px}
+.famtop a:hover{text-decoration-color:currentColor}
+.famtop b{font-weight:700}
+.famtop .sep{opacity:.6}
+.famtop .famsw a{padding:0 10px;border:1px solid var(--line,rgba(0,0,0,.14));border-radius:999px;background:var(--panel,transparent);text-decoration:none}
+.famtop .lbl{font-weight:500}
+.famtop .en+.zh::before{content:none!important}
+[data-lang="both"] .famtop .zh{display:none}
+@media (pointer:coarse){.famtop a{min-height:44px}}
+@media print{.famtop{display:none}}
+body:has(.deckpage) .famtop{display:none}
